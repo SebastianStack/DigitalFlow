@@ -1,0 +1,300 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Asegurar ancho completo */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Arreglar problemas de texto cortado */
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.3 !important;
+  margin-bottom: 1rem !important;
+  overflow: visible !important;
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.5rem !important;
+}
+
+/* Asegurar que motion.h1 no tenga problemas */
+.motion-h1-fix {
+  line-height: 1.3 !important;
+  overflow: visible !important;
+  display: block !important;
+  padding-bottom: 0.75rem !important;
+}
+
+/* Eliminar cualquier problema de clipping */
+* {
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+}
+
+/* Arreglar botones del hero */
+.hero-button {
+  color: white !important;
+  text-decoration: none !important;
+  -webkit-text-fill-color: white !important;
+  background-clip: padding-box !important;
+}
+
+.hero-button:hover {
+  color: white !important;
+  -webkit-text-fill-color: white !important;
+}
+
+/* Asegurar fondo blanco en formularios */
+input, textarea, select {
+  background-color: white !important;
+  color: #1f2937 !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #6b7280 !important;
+}
+
+/* Específicamente para el formulario de contacto */
+form input, form textarea, form select {
+  background-color: white !important;
+  border: 1px solid #d1d5db !important;
+  color: #1f2937 !important;
+  background-image: none !important;
+  background: white !important;
+}
+
+/* Forzar fondo blanco sin ningún gris */
+input[type="text"], input[type="email"], textarea, select {
+  background: white !important;
+  background-color: white !important;
+  background-image: none !important;
+}
+
+/* Eliminar cualquier estilo de navegador por defecto */
+input, textarea, select {
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+  background: white !important;
+  background-color: white !important;
+}
+
+.text-gradient-fix {
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  -webkit-text-fill-color: unset !important;
+  background-clip: unset !important;
+  color: #1f2937 !important;
+  padding-bottom: 0.75rem !important;
+  line-height: 1.3 !important;
+}
+
+/* Estilos personalizados para ancho completo */
+.container-responsive {
+  width: 100%;
+  margin: 0;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  max-width: none;
+}
+
+@media (min-width: 768px) {
+  .container-responsive {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-responsive {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container-responsive {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container-responsive {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+}
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.card {
+  padding: 2em;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  /* Estilos específicos para botones se manejan en componentes */
+}
+
+/* Optimizaciones para renderizado 3D */
+canvas {
+  display: block;
+  outline: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Animaciones suaves para efectos 3D */
+.tilt-container {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+/* Gradientes animados */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.gradient-animated {
+  background: linear-gradient(-45deg, #667eea, #764ba2, #f093fb, #f5576c, #4facfe, #00f2fe);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+/* Efectos de cristal mejorados */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+/* Estilos 3D mejorados */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-gpu {
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+/* Animaciones 3D suaves */
+@keyframes float3d {
+  0%, 100% { 
+    transform: translateY(0px) rotateX(0deg) rotateY(0deg);
+  }
+  33% { 
+    transform: translateY(-10px) rotateX(5deg) rotateY(5deg);
+  }
+  66% { 
+    transform: translateY(-5px) rotateX(-3deg) rotateY(-3deg);
+  }
+}
+
+.float-3d {
+  animation: float3d 6s ease-in-out infinite;
+}
+
+/* Efectos de iluminación 3D */
+.glow-3d {
+  box-shadow: 
+    0 0 20px rgba(59, 130, 246, 0.3),
+    0 0 40px rgba(59, 130, 246, 0.2),
+    inset 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+/* Optimización para dispositivos móviles */
+@media (max-width: 768px) {
+  canvas {
+    height: 50vh !important;
+  }
+  
+  .perspective-1000 {
+    perspective: 500px;
+  }
+}

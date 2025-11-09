@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F8EF7"/>
+      <stop offset="100%" style="stop-color:#A855F7"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Fondo gradiente muy redondeado -->
+  <rect width="16" height="16" rx="4" fill="url(#bgGrad)"/>
+  
+  <!-- Fondo blanco interno -->
+  <rect x="1.5" y="1.5" width="13" height="13" rx="3" fill="white"/>
+  
+  <!-- Iconos simplificados centrados verticalmente -->
+  
+  <!-- Edit (lápiz) - superior -->
+  <g transform="translate(8,4)">
+    <rect x="-1.5" y="-0.5" width="3" height="1" rx="0.3" fill="#374151"/>
+    <circle cx="1" cy="0" r="0.3" fill="none" stroke="#374151" stroke-width="0.4"/>
+  </g>
+  
+  <!-- Zap (rayo) - centro -->
+  <g transform="translate(8,8)">
+    <path d="M-1.5,-1.5 L0.5,0 L-0.5,0 L1.5,1.5 L-0.5,0 L0.5,0 Z" fill="#F59E0B"/>
+  </g>
+  
+  <!-- Rocket (cohete) - inferior -->
+  <g transform="translate(8,12)">
+    <ellipse cx="0" cy="-0.5" rx="1.2" ry="1.5" fill="#EF4444"/>
+    <ellipse cx="0" cy="-0.5" rx="0.8" ry="1" fill="#F87171"/>
+  </g>
+</svg>

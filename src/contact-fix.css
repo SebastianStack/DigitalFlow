@@ -1,0 +1,60 @@
+/* Forzar fondo blanco en formulario de contacto */
+.contact-form-field {
+  background: white !important;
+  background-color: white !important;
+  background-image: none !important;
+  color: #1f2937 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 8px !important;
+  padding: 12px !important;
+  width: 100% !important;
+  outline: none !important;
+  transition: all 0.2s ease !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+.contact-form-field:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+.contact-form-field::placeholder {
+  color: #6b7280 !important;
+}
+
+/* SOLUCIÓN PARA AUTOCOMPLETADO DEL NAVEGADOR */
+.contact-form-field:-webkit-autofill,
+.contact-form-field:-webkit-autofill:hover,
+.contact-form-field:-webkit-autofill:focus,
+.contact-form-field:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px white inset !important;
+  -webkit-text-fill-color: #1f2937 !important;
+  background-color: white !important;
+  background: white !important;
+  transition: background-color 5000s ease-in-out 0s !important;
+}
+
+/* Firefox autofill */
+.contact-form-field:-moz-autofill {
+  background-color: white !important;
+  color: #1f2937 !important;
+}
+
+/* Específico para cada tipo de input */
+input.contact-form-field,
+textarea.contact-form-field,
+select.contact-form-field {
+  background: white !important;
+  background-color: white !important;
+}
+
+/* Forzar autofill en todos los estados */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px white inset !important;
+  -webkit-text-fill-color: #1f2937 !important;
+}
